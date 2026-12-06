@@ -220,6 +220,10 @@ curl http://localhost:1337/v1/chat/completions -d '{
   <a href="https://github.com/akaMrNagar"><img src="https://avatars.githubusercontent.com/u/80568442?v=4&s=96" width="48" height="48" alt="akaMrNagar" /></a>
 </p>
 
+#### Community Thanks
+
+A special thank-you to @alti-pro and @stevibe for helping us make Atomic Chat better and grow together as a community.
+
 ---
 
 ### Atomic Agent
