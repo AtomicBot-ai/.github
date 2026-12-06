@@ -224,6 +224,11 @@ curl http://localhost:1337/v1/chat/completions -d '{
 
 A special thank-you to @alti-pro and @stevibe for helping us make Atomic Chat better and grow together as a community.
 
+<p align="left">
+  <a href="https://github.com/alti-pro"><img src="https://avatars.githubusercontent.com/u/64363023?v=4&s=96" width="48" height="48" alt="alti-pro" /></a>
+  <a href="https://github.com/stevibe"><img src="https://avatars.githubusercontent.com/u/268855905?v=4&s=96" width="48" height="48" alt="stevibe" /></a>
+</p>
+
 ---
 
 ### Atomic Agent
