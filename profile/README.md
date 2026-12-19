@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atomicbot.chat">Website</a> ·
+  <a href="https://atomic.chat/">Website</a> ·
   <a href="https://discord.com/invite/8wGSsvmg4V">Discord</a> ·
   <a href="https://x.com/atomic_chat_hq">X</a>
 </p>
